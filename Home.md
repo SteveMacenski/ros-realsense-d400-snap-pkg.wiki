@@ -9,3 +9,17 @@ Current versions develop around  F/W version 5.9.13.0 on the cameras with librea
 
 Firmware can be found here: https://downloadcenter.intel.com/download/27954/Latest-Firmware-for-Intel-RealSense-D400-Product-Family?v=t
 
+To get the tool:
+
+```
+echo 'deb http://realsense-hw-public.s3.amazonaws.com/Debian/apt-repo xenial main' | sudo tee /etc/apt/sources.list.d/realsense-public.list
+
+sudo apt-key adv --keyserver keys.gnupg.net --recv-key 6F3EFCDE
+
+sudo apt update
+
+sudo apt install intel-realsense-dfu*
+```
+
+
+
